@@ -37,7 +37,7 @@ class WorkoutAdapter(
         fun bind(workout: WorkoutEntity) {
             binding.apply {
                 tvExerciseName.text = workout.exerciseName
-                tvSetsReps.text = "${workout.targetSets} x ${workout.targetReps}"
+                tvSetsReps.text = "${workout.targetSets} Sets / ${workout.targetReps} Reps"
                 cbCompleted.isChecked = workout.isCompleted
 
                 // Toggle completion on checkbox tap
