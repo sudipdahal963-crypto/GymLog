@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Screen 1: Home (Dashboard with progress bars) -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.jeiu.gymlog.ui.home.HomeFragment"
+        android:label="GymLog"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_workoutList"
+            app:destination="@id/workoutListFragment" />
+        <action
+            android:id="@+id/action_home_to_nutrition"
+            app:destination="@id/nutritionFragment" />
+    </fragment>
+
+    <!-- Screen 2: Workout List (RecyclerView + FAB) -->
+    <fragment
+        android:id="@+id/workoutListFragment"
+        android:name="com.jeiu.gymlog.ui.workout.list.WorkoutListFragment"
+        android:label="Today's Workout"
+        tools:layout="@layout/fragment_workout_list">
+        <action
+            android:id="@+id/action_workoutList_to_workoutDetail"
+            app:destination="@id/workoutDetailFragment" />
+    </fragment>
+
+    <!-- Screen 3: Add New Workout (EditText form) -->
+    <fragment
+        android:id="@+id/workoutDetailFragment"
+        android:name="com.jeiu.gymlog.ui.workout.detail.WorkoutDetailFragment"
+        android:label="Add New Workout"
+        tools:layout="@layout/fragment_workout_detail" />
+
+    <!-- Screen 4: Protein Tracker -->
+    <fragment
+        android:id="@+id/nutritionFragment"
+        android:name="com.jeiu.gymlog.ui.nutrition.NutritionFragment"
+        android:label="Protein Tracker"
+        tools:layout="@layout/fragment_nutrition" />
+
+</navigation>

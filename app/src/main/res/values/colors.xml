@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark navy gym theme — green accent for fitness vibe -->
+    <color name="md_theme_primary">#FF00C853</color>
+    <color name="md_theme_on_primary">#FF00391A</color>
+    <color name="md_theme_primary_container">#FF00522A</color>
+    <color name="md_theme_secondary">#FF4DB6AC</color>
+    <color name="md_theme_error">#FFFF5252</color>
+    <color name="md_theme_background">#FF0A0E14</color>
+    <color name="md_theme_surface">#FF1A1F28</color>
+</resources>
